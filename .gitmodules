@@ -1,0 +1,4 @@
+[submodule "envoy-gateway"]
+	path = envoy-gateway
+	url = https://github.com/envoyproxy/gateway.git
+	branch = release/v1.9
